@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "energy-ai-exception-copilot"
+version = "0.1.0"
+description = "Python MVP for an AI-assisted utility exception handling workflow."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Julio Caesar" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+app = [
+  "streamlit>=1.43,<2.0"
+]
+dev = [
+  "pytest>=8.0,<9.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
